@@ -2,8 +2,8 @@
 ## Aim
 To implement Huffman coding to compress the data using Python.
 
-Name : Arun S
-Reg no : 212224230023
+Name : Manoj R
+Reg no : 212225040225
 
 ## Software Required
 1. Anaconda - Python 3.7
@@ -22,10 +22,8 @@ Reg no : 212224230023
 ### Step4:
 <br>calculate frequency of occurence.
 
-Step5:print the characters and its huffmancode.
-
 ### Step5:
-<br>
+<br>print the characters and its huffmancode.
 
  
 ## Program:
