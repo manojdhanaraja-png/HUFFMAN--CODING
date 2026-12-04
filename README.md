@@ -28,29 +28,6 @@ Reg no : 212225040225
  
 ## Program:
 
-``` Python
-# Get the input String
-
-
-
-# Create tree nodes
-
-
-
-# Main function to implement huffman coding
-
-
-
-# Calculate frequency of occurrence
-
-
-
-
-# Print the characters and its huffmancode
-
-
-
-
 
 ```
 ## Output:
